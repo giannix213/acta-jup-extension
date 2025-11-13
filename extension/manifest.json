@@ -1,0 +1,50 @@
+{
+  "manifest_version": 3,
+  "name": "ACTA JUP - Transcripción de Audiencias Judiciales",
+  "version": "1.0.0",
+  "description": "Transcribe audiencias de Zoom y Google Meet en tiempo real y genera actas judiciales automáticamente. 100% gratis.",
+  "permissions": [
+    "activeTab",
+    "storage",
+    "tabs",
+    "scripting",
+    "tabCapture"
+  ],
+  "host_permissions": [
+    "https://meet.google.com/*",
+    "https://*.zoom.us/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://meet.google.com/*",
+        "https://*.zoom.us/*"
+      ],
+      "js": ["content.js"],
+      "css": ["styles.css"],
+      "run_at": "document_end"
+    }
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  },
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "web_accessible_resources": [
+    {
+      "resources": ["sidebar.html", "styles.css", "icons/*"],
+      "matches": ["https://meet.google.com/*", "https://*.zoom.us/*"]
+    }
+  ]
+}

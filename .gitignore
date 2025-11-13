@@ -1,0 +1,40 @@
+# Node modules
+node_modules/
+client/node_modules/
+
+# Build files
+client/build/
+dist/
+
+# Environment variables
+.env
+.env.local
+
+# Logs
+logs/
+*.log
+
+# Temporary files
+uploads/
+temp/
+*.tmp
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Package files
+*.zip
+*.crx
+*.pem
+
+# Database
+*.db
+*.sqlite

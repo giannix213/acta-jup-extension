@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ACTA JUP</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      width: 350px;
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', sans-serif;
+      background: #f8f9fa;
+    }
+
+    .header {
+      background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+
+    .header h1 {
+      font-size: 18px;
+      font-weight: 600;
+      margin-bottom: 5px;
+    }
+
+    .header p {
+      font-size: 12px;
+      opacity: 0.9;
+    }
+
+    .content {
+      padding: 20px;
+    }
+
+    .status {
+      background: white;
+      border-radius: 8px;
+      padding: 15px;
+      margin-bottom: 15px;
+      box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    }
+
+    .status-indicator {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 10px;
+    }
+
+    .status-dot {
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      background: #dc3545;
+    }
+
+    .status-dot.active {
+      background: #28a745;
+      animation: pulse 2s infinite;
+    }
+
+    @keyframes pulse {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.5; }
+    }
+
+    .status-text {
+      font-size: 14px;
+      font-weight: 500;
+      color: #333;
+    }
+
+    .juzgado-selector {
+      background: white;
+      border-radius: 8px;
+      padding: 15px;
+      margin-bottom: 15px;
+      box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    }
+
+    .juzgado-selector label {
+      display: block;
+      font-size: 12px;
+      font-weight: 600;
+      color: #666;
+      margin-bottom: 8px;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+    }
+
+    .juzgado-buttons {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .juzgado-btn {
+      padding: 12px;
+      border: 2px solid #e0e0e0;
+      border-radius: 6px;
+      background: white;
+      cursor: pointer;
+      transition: all 0.2s;
+      font-size: 13px;
+      text-align: left;
+    }
+
+    .juzgado-btn:hover {
+      border-color: #667eea;
+      background: #f8f9ff;
+    }
+
+    .juzgado-btn.active {
+      border-color: #667eea;
+      background: #667eea;
+      color: white;
+      font-weight: 600;
+    }
+
+    .juzgado-btn .judge-name {
+      display: block;
+      font-size: 11px;
+      opacity: 0.8;
+      margin-top: 3px;
+    }
+
+    .action-buttons {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .btn {
+      padding: 12px;
+      border: none;
+      border-radius: 6px;
+      font-size: 14px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.2s;
+    }
+
+    .btn-primary {
+      background: #667eea;
+      color: white;
+    }
+
+    .btn-primary:hover {
+      background: #5568d3;
+    }
+
+    .btn-primary:disabled {
+      background: #ccc;
+      cursor: not-allowed;
+    }
+
+    .btn-secondary {
+      background: white;
+      color: #667eea;
+      border: 2px solid #667eea;
+    }
+
+    .btn-secondary:hover {
+      background: #f8f9ff;
+    }
+
+    .info {
+      font-size: 11px;
+      color: #666;
+      text-align: center;
+      margin-top: 15px;
+      padding-top: 15px;
+      border-top: 1px solid #e0e0e0;
+    }
+
+    .meeting-info {
+      background: #fff3cd;
+      border-left: 4px solid #ffc107;
+      padding: 10px;
+      margin-bottom: 15px;
+      border-radius: 4px;
+      font-size: 12px;
+      color: #856404;
+    }
+  </style>
+</head>
+<body>
+  <div class="header">
+    <h1>⚖️ ACTA JUP</h1>
+    <p>Transcripción de Audiencias</p>
+  </div>
+
+  <div class="content">
+    <div class="status">
+      <div class="status-indicator">
+        <div class="status-dot" id="statusDot"></div>
+        <span class="status-text" id="statusText">No hay reunión activa</span>
+      </div>
+    </div>
+
+    <div id="meetingInfo" class="meeting-info" style="display: none;">
+      Únete a una reunión de Zoom o Google Meet para comenzar
+    </div>
+
+    <div class="juzgado-selector">
+      <label>Selecciona el Juzgado</label>
+      <div class="juzgado-buttons">
+        <button class="juzgado-btn active" data-juzgado="primer_jup">
+          <div>Primer JUP</div>
+          <span class="judge-name">Juez: Floresmila Reyes Espinoza</span>
+        </button>
+        <button class="juzgado-btn" data-juzgado="segundo_jup">
+          <div>Segundo JUP</div>
+          <span class="judge-name">Juez: Erica Patricia Espinoza Tello</span>
+        </button>
+        <button class="juzgado-btn" data-juzgado="tercer_jup">
+          <div>Tercer JUP</div>
+          <span class="judge-name">Juez: Eber Raúl Quiroz Laguna</span>
+        </button>
+      </div>
+    </div>
+
+    <div class="action-buttons">
+      <button class="btn btn-primary" id="startBtn">
+        🎙️ Iniciar Transcripción
+      </button>
+      <button class="btn btn-secondary" id="viewBtn" style="display: none;">
+        📄 Ver Actas Guardadas
+      </button>
+    </div>
+
+    <div class="info">
+      100% Gratis • Transcripción en tiempo real<br>
+      Funciona con Zoom y Google Meet
+    </div>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>

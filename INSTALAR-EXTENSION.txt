@@ -1,0 +1,151 @@
+╔═══════════════════════════════════════════════════════════════╗
+║                                                               ║
+║         ⚖️ ACTA JUP - EXTENSIÓN DE CHROME                    ║
+║         Transcripción en Tiempo Real                          ║
+║                                                               ║
+╚═══════════════════════════════════════════════════════════════╝
+
+
+🚀 INSTALACIÓN EN 3 PASOS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+PASO 1: Abrir Extensiones de Chrome
+────────────────────────────────────────────────────────────────
+1. Abre Google Chrome
+2. Escribe en la barra de direcciones: chrome://extensions/
+3. Presiona Enter
+
+
+PASO 2: Activar Modo Desarrollador
+────────────────────────────────────────────────────────────────
+1. En la esquina superior derecha, verás un interruptor que dice:
+   "Modo de desarrollador"
+2. Actívalo (debe ponerse azul)
+
+
+PASO 3: Cargar la Extensión
+────────────────────────────────────────────────────────────────
+1. Haz clic en el botón "Cargar extensión sin empaquetar"
+2. Navega hasta la carpeta de este proyecto
+3. Selecciona la carpeta llamada: extension
+4. Haz clic en "Seleccionar carpeta"
+
+
+✅ ¡LISTO!
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Verás el icono de ACTA JUP en tu barra de herramientas de Chrome.
+
+
+📖 CÓMO USAR
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+PASO 1: Únete a una Reunión
+   → Abre Zoom o Google Meet
+   → Únete a una reunión
+
+PASO 2: Abre la Extensión
+   → Haz clic en el icono de ACTA JUP
+   → Selecciona el juzgado (Primer, Segundo o Tercer JUP)
+
+PASO 3: Iniciar Transcripción
+   → Haz clic en "🎙️ Iniciar Transcripción"
+   → Permite el acceso al micrófono
+   → Se abrirá un panel lateral
+
+PASO 4: Ver Transcripción en Tiempo Real
+   → El panel mostrará todo lo que se dice
+   → La transcripción se guarda automáticamente
+
+PASO 5: Generar Acta
+   → Cuando termines, haz clic en "📄 Generar Acta"
+   → El acta se descargará automáticamente
+
+
+✨ CARACTERÍSTICAS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+✅ Transcripción en tiempo real
+✅ 100% GRATIS - Sin API Keys
+✅ Funciona con Zoom y Google Meet
+✅ 3 plantillas de juzgados
+✅ Generación automática de actas
+✅ Guardado automático
+✅ Descarga de actas
+
+
+🎯 INTERFAZ COMO TACTIQ
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+La extensión tiene un panel lateral moderno que muestra:
+
+┌─────────────────────────────────┐
+│ ⚖️ ACTA JUP              [✕]   │
+├─────────────────────────────────┤
+│ ● Escuchando...                 │
+├─────────────────────────────────┤
+│ Primer JUP                      │
+│ Juez: Floresmila Reyes          │
+├─────────────────────────────────┤
+│ Transcripción en tiempo real:   │
+│                                 │
+│ [Aquí aparece todo lo que       │
+│  se dice en la reunión]         │
+│                                 │
+├─────────────────────────────────┤
+│ [📄 Generar Acta]               │
+│ [🗑️ Limpiar]                    │
+└─────────────────────────────────┘
+
+
+💡 CONSEJOS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+• Habla claro y pausado
+• Usa un micrófono de buena calidad
+• Evita ruido de fondo
+• Verifica que Chrome tenga permisos de micrófono
+• La transcripción mejora con el tiempo
+
+
+❓ PROBLEMAS COMUNES
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+"No aparece el icono"
+→ Verifica que la extensión esté activada en chrome://extensions/
+
+"No funciona el micrófono"
+→ Ve a chrome://settings/content/microphone
+→ Asegúrate de que Chrome tenga permisos
+
+"El panel no se abre"
+→ Recarga la página de la reunión
+→ Haz clic de nuevo en el icono de la extensión
+
+"La transcripción no es precisa"
+→ Habla más claro y pausado
+→ Mejora la calidad del audio
+→ Reduce el ruido de fondo
+
+
+🔄 ACTUALIZAR LA EXTENSIÓN
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Si haces cambios en el código:
+
+1. Ve a chrome://extensions/
+2. Busca "ACTA JUP"
+3. Haz clic en el botón de recargar (🔄)
+
+
+📚 MÁS INFORMACIÓN
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Lee el archivo: extension/README.md
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+¡Disfruta transcribiendo tus audiencias judiciales! 🎉
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
